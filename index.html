@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projectile Motion Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>Projectile Motion</h1>
+            
+            <div class="control-group">
+                <label for="velocity">
+                    <span>Initial Velocity (v₀)</span>
+                    <span class="value" id="velocity-value">50</span>
+                </label>
+                <input type="range" id="velocity" min="10" max="150" value="50" step="1">
+            </div>
+
+            <div class="control-group">
+                <label for="angle">
+                    <span>Launch Angle (θ)</span>
+                    <span class="value" id="angle-value">45</span>°
+                </label>
+                <input type="range" id="angle" min="0" max="90" value="45" step="1">
+            </div>
+
+            <div class="button-group">
+                <button id="fire-btn" class="btn btn-primary">Fire</button>
+                <button id="reset-btn" class="btn btn-secondary">Reset</button>
+                <button id="clear-btn" class="btn btn-secondary">Clear Trails</button>
+            </div>
+
+            <div class="stats-panel">
+                <h2>Stats</h2>
+                <div class="stat-item">
+                    <span class="stat-label">Height:</span>
+                    <span class="stat-value" id="height-stat">0.00</span> m
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Distance:</span>
+                    <span class="stat-value" id="distance-stat">0.00</span> m
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Time:</span>
+                    <span class="stat-value" id="time-stat">0.00</span> s
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Velocity:</span>
+                    <span class="stat-value" id="velocity-stat">0.00</span> m/s
+                </div>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="projectile.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
